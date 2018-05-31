@@ -1,14 +1,1 @@
-Siendo n el numero de individuos que tiene una poblacion
-
-La estrategia de seleccion:
-	Se toman dos individuos de la poblacion al azar (n veces), perdura el mejor.
-	Se repite este proceso n veces.
-	....Quedaran muchos individuos repetidos.
-
-La estrategia de reproduccion
-	Toma dos individuos de la poblacion y les aplica crossover (n/2 veces).
-	El crossover intercambia estado de sensores y ubicacion de sensores. 
-	Es de un punto seleccionado al azar. 
-	Solo a los sensores encendidos, les correspondera una ubiacion (apagados, null)
-	El operador de mutacion tomara un individuo, y 
-	
+Siempre modificar la variable outPutDir La clase principal es executor.SensorsCoverageTestInstanceExecutor. La libreria Apache POI es necesaria para imprimir los datos en excel https://poi.apache.org/download.html#POI-3.17 Corre en threads. MAX_NUM_HILOS para setear cantidad máxima de threads. Tracing para especificar si se desea que el algoritmo muestre una traza por consola de los datos de los individuos o no. outputDir para señalar el directorio de los ficheros de salida.
