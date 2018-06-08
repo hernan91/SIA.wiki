@@ -1,9 +1,10 @@
-## Siempre modificar la variable outPutDir.
+Siempre modificar la variable outPutDir en la clase principal o dara errores de escritura
 
 ***
 
 La clase principal es **executor.SensorsCoverageTestInstanceExecutor**. 
-La libreria Apache POI es necesaria para imprimir los datos en excel https://poi.apache.org/download.html#POI-3.17
+La libreria Apache POI es necesaria para generar ficheros excel (necesario para trabajar ficheros con múltiples pestañas)
+De aca se descarga https://poi.apache.org/download.html#POI-3.17
 
 ***
 
